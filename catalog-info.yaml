@@ -1,0 +1,10 @@
+---
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: empty-wp
+  description: Empty upstream template for Terminus Build Tools plugin
+spec:
+  type: template
+  lifecycle: production
+  owner: sitex
